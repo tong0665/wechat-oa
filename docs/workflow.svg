@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="296" viewBox="0 0 1120 296" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">从一组图片到公众号草稿</title>
+  <desc id="desc">第一步，上传图片或提供图片路径，说明期数。第二步，在本地预览排版，提出修改并复审。第三步，确认后说“推送”，将图文保存到公众号草稿箱，不会群发。</desc>
+  <style>
+    text {font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans CN","WenQuanYi Micro Hei",sans-serif}
+    .heading {font-size:28px;font-weight:650;fill:#163e34;letter-spacing:1px}
+    .caption {font-size:21px;fill:#38594f}
+    .num {font-size:23px;font-style:italic;font-family:Georgia,"Times New Roman",serif;font-weight:700;fill:#ba4a1b}
+    .label {font-size:19px;font-weight:650;fill:#193c33;text-anchor:middle}
+    .line {stroke:#173f35;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+  </style>
+  <rect width="1120" height="296" rx="20" fill="#faf7ed"/>
+  <g fill="#dde8db">
+    <ellipse cx="190" cy="166" rx="115" ry="9"/>
+    <ellipse cx="560" cy="166" rx="116" ry="9"/>
+    <ellipse cx="930" cy="166" rx="112" ry="9"/>
+  </g>
+  <g fill="none" stroke="#b35427" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M324 103Q367 82 423 99m-15-13 15 13-19 5"/>
+    <path d="M696 103Q739 82 795 99m-15-13 15 13-19 5"/>
+  </g>
+
+  <!-- Folder with two photo prints and an example issue count. -->
+  <g transform="translate(190 0)">
+    <path class="line" fill="#235d4d" d="M-94 155V61q0-8 8-8h47l13 14h101q8 0 8 8v80q0 9-10 9H-83q-11 0-11-9Z"/>
+    <g transform="translate(-66 52) rotate(-9)">
+      <rect class="line" width="94" height="94" rx="4" fill="#fffefd"/>
+      <path fill="#f9c4a5" d="M8 8h78v68H8z"/>
+      <circle cx="28" cy="26" r="10" fill="#f56b32"/>
+      <path fill="#da7743" d="M8 49 39 38 86 52v24H8Z"/>
+    </g>
+    <g transform="translate(-24 24) rotate(9)">
+      <rect class="line" width="92" height="109" rx="4" fill="#fffefd"/>
+      <path fill="#c4e4d8" d="M8 8h76v84H8z"/>
+      <circle cx="60" cy="27" r="11" fill="#ff883e"/>
+      <path fill="#5b9c84" d="M8 61 34 30l17 18 11-7 22 21v30H8z"/>
+      <path fill="#2b6754" d="M8 67q29-14 54-9l22 5v29H8z"/>
+      <path fill="#fffdf6" d="m23 43 11-13 11 12-9-3-5 4-3-3z"/>
+    </g>
+    <path class="line" fill="#7ec4a7" d="M-94 155V91q0-8 8-8h51l13 13H78q9 0 7 9l-9 51q-1 8-10 8H-84q-10 0-10-9Z"/>
+    <path d="M-77 106h34m-34 9h22" class="line" fill="none"/>
+    <g transform="translate(57 135) rotate(-7)">
+      <rect class="line" x="-35" y="-20" width="70" height="40" rx="9" fill="#ffb577"/>
+      <text class="label" y="7">3 期</text>
+    </g>
+  </g>
+
+  <!-- Local preview and editing. -->
+  <g transform="translate(560 0)">
+    <rect class="line" x="-91" y="38" width="177" height="122" rx="9" fill="#245744"/>
+    <rect class="line" x="-95" y="33" width="176" height="122" rx="9" fill="#fffefa"/>
+    <path class="line" d="M-95 55V42a9 9 0 0 1 9-9H72a9 9 0 0 1 9 9v13Z" fill="#b8dfce"/>
+    <g fill="#245744"><circle cx="-80" cy="44" r="3"/><circle cx="-69" cy="44" r="3"/><circle cx="-58" cy="44" r="3"/></g>
+    <path d="M-80 73h59" stroke="#183e34" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-81" y="84" width="71" height="57" fill="#c4e4d8"/>
+    <circle cx="-27" cy="98" r="8" fill="#fa7735"/>
+    <path d="m-81 125 22-26 21 19 12-7 16 14v16h-71Z" fill="#579c84"/>
+    <path d="M-81 124q36 13 71 3v14h-71Z" fill="#265c4c"/>
+    <path d="M4 73h46M4 84h31M4 129h36M4 140h18" stroke="#789589" stroke-width="4" stroke-linecap="round"/>
+    <rect x="2" y="96" width="49" height="22" rx="2" fill="#ffd6ad"/>
+    <rect x="56" y="96" width="12" height="22" rx="2" fill="#f19057"/>
+    <g transform="translate(36 139) rotate(34)" class="line">
+      <path fill="#ff884a" d="M-10-100h20v80h-20z"/>
+      <path fill="#ffc497" d="M-10-96v-10q0-6 6-6h8q6 0 6 6v10Z"/>
+      <path fill="#fef5d6" d="M-10-96h20v8h-20zm0 76h20L0 2Z"/>
+      <path d="M0-88v68"/>
+      <path fill="#173f35" d="m0 2-4-9h8Z"/>
+    </g>
+  </g>
+
+  <!-- A single draft remains in the tray. -->
+  <g transform="translate(930 0)">
+    <path class="line" d="M-95 118l24-47H65l23 47v39H-95Z" fill="#498b73"/>
+    <rect class="line" x="-62" y="38" width="113" height="111" rx="6" fill="#fffefa"/>
+    <path d="M-44 59h42" stroke="#1d4d40" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-44 75h55m-55 11H32m-76 11H24" stroke="#839d92" stroke-width="4" stroke-linecap="round"/>
+    <path class="line" fill="#8bcdaf" d="M-95 116h54l8 14h59l8-14h54v38q0 10-10 10H-85q-10 0-10-10Z"/>
+    <path class="line" d="M-19 146h31"/>
+    <path class="line" d="M12 34q0-9 10-9h68q9 0 9 9v25q0 9-9 9H48L29 82l2-14h-9q-10 0-10-9Z" fill="#ffb577"/>
+    <text class="label" x="56" y="53">推送</text>
+  </g>
+
+  <g text-anchor="middle">
+    <text class="heading" x="190" y="221"><tspan class="num">01</tspan><tspan dx="12">提供素材</tspan></text>
+    <text class="caption" x="190" y="261">发图片或路径，说要排几期</text>
+    <text class="heading" x="560" y="221"><tspan class="num">02</tspan><tspan dx="12">本地审稿</tspan></text>
+    <text class="caption" x="560" y="261">逐期预览，提出修改后再审</text>
+    <text class="heading" x="930" y="221"><tspan class="num">03</tspan><tspan dx="12">存入草稿箱</tspan></text>
+    <text class="caption" x="930" y="261">确认后说「推送」，不会群发</text>
+  </g>
+</svg>
